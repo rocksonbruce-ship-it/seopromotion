@@ -1,0 +1,105 @@
+========================================================
+  CODECRAFT TUTORING — SOCIAL MEDIA PROMOTION PLAN
+  CA-FWBDV / Assignment 5
+========================================================
+
+Client: CodeCraft Tutoring
+
+--------------------------------------------------------
+WHAT PRODUCT/SERVICE IS BEING PROMOTED?
+--------------------------------------------------------
+Online and in-person tutoring services that teach coding
+(HTML, CSS, Python, JavaScript, and more) to kids aged
+8–16 and adult beginners interested in a career change
+or personal growth. Services include weekly group classes,
+one-on-one sessions, and self-paced video courses.
+
+--------------------------------------------------------
+WHO IS THE TARGET AUDIENCE?
+--------------------------------------------------------
+Primary Audience:
+  - Parents of children aged 8–16 who want to give their
+    kids a head start in STEM education.
+  - Parents seeking after-school enrichment programs that
+    are both educational and engaging.
+
+Secondary Audience:
+  - Adult beginners (ages 18–40) looking to transition into
+    tech careers or build personal projects.
+  - College students wanting to supplement their studies
+    with practical coding skills.
+
+Demographics:
+  - Age range: Parents (30–50), Adults (18–40)
+  - Location: Vancouver, BC and surrounding areas (also
+    open to online learners globally)
+  - Income: Middle-class families valuing education
+  - Interests: Technology, education, career development,
+    STEM activities, digital literacy
+
+--------------------------------------------------------
+WHICH PLATFORMS ARE MOST SUITABLE?
+--------------------------------------------------------
+1. YouTube
+   - Best for: Tutorial videos, coding walkthroughs,
+     student success stories, free lesson previews.
+   - Posting frequency: 2 videos per week
+   - Content type: "Coding with Kids" series, beginner
+     Python episodes, HTML/CSS crash courses.
+
+2. Instagram
+   - Best for: Short reels of students coding, tips,
+     visual quotes, countdown to new courses.
+   - Posting frequency: Daily stories, 4 posts per week
+   - Content type: Student spotlight, coding tip cards,
+     behind-the-scenes, event announcements.
+
+3. Facebook
+   - Best for: Community building, parent groups, event
+     promotion, longer-form posts.
+   - Posting frequency: 3–4 posts per week
+   - Content type: Blog shares, testimonials, workshop
+     announcements, Q&A sessions.
+
+4. X (formerly Twitter)
+   - Best for: Quick tips, industry news, thread-style
+     lessons, engaging with the dev community.
+   - Posting frequency: 5–7 posts per week
+   - Content type: #CodeTip threads, coding challenges,
+     retweets of STEM news.
+
+--------------------------------------------------------
+PROPOSED HASHTAGS (5)
+--------------------------------------------------------
+#LearnToCode
+#CodeWithConfidence
+#STEMforKids
+#BeginnerCoders
+#CodeCraftTutoring
+
+--------------------------------------------------------
+PROMOTIONAL STRATEGY (2–3 sentences)
+--------------------------------------------------------
+CodeCraft Tutoring will lead with YouTube as the primary
+channel for long-form educational content, publishing
+weekly coding tutorials and student success stories to
+build trust and demonstrate teaching quality. Instagram
+and Facebook will support the YouTube strategy by
+amplifying short-form content, sharing parent testimonials,
+and promoting upcoming workshops to drive enrollment.
+Across all platforms, consistent branding, the
+#CodeCraftTutoring hashtag, and clear calls-to-action
+("Book a Free Trial Class") will guide prospects from
+social engagement to the website and conversion.
+
+--------------------------------------------------------
+NOTE
+--------------------------------------------------------
+"CodeCraft Tutoring" is a fictional business name created
+solely for the purpose of this academic project.
+All branding, promotional material, and digital content
+were produced for learning and demonstration only.
+
+========================================================
+  END OF PROMOTION PLAN
+========================================================
